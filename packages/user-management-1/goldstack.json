@@ -10,14 +10,14 @@
       "awsUser": "goldstack-dev",
       "awsRegion": "us-west-2",
       "configuration": {
-        "cognitoDomain": "auth-integration-1795844762825.dev.goldstack.party",
-        "userPoolName": "integration-pool-1795844762825",
+        "cognitoDomain": "auth-integration-1796650153788.dev.goldstack.party",
+        "userPoolName": "integration-pool-1796650153788",
         "hostedZoneDomain": "dev.goldstack.party",
         "cookieDomain": ".dev.goldstack.party",
         "cookieSameSite": "None",
         "callbackUrl": "https://ssr.examples.templates.dev.goldstack.party"
       },
-      "tfStateKey": "user-management-1-prod-15f9de69611c41c3910a.tfstate"
+      "tfStateKey": "user-management-1-prod-b002d2e2b5f38f850136.tfstate"
     }
   ]
 }
