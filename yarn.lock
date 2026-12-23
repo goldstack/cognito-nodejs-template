@@ -1340,13 +1340,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-user-management-cli@npm:0.1.132":
-  version: 0.1.132
-  resolution: "@goldstack/template-user-management-cli@npm:0.1.132"
+"@goldstack/template-user-management-cli@npm:0.1.133":
+  version: 0.1.133
+  resolution: "@goldstack/template-user-management-cli@npm:0.1.133"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-user-management": "npm:0.2.26"
+    "@goldstack/template-user-management": "npm:0.2.27"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
@@ -1355,20 +1355,20 @@ __metadata:
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-user-management: ./bin/template
-  checksum: 10/298b50d6f36f2b058132b5d25d328306ff558c8ec2206fa837d67b982ca8d843738d04c5984c5c4ff294c17a4ce04a677fd1f629026a0d52fcfe75ea3eb61ef1
+  checksum: 10/4e6bf91a5bbfb18c2446e4bce042c946be7375cf56919cdaec827db7de56be31d2ad9aa284732d2f6c17fded6daf29bd926efdd5ce9933c930ff09dca7f6c9d0
   languageName: node
   linkType: hard
 
-"@goldstack/template-user-management@npm:0.2.26":
-  version: 0.2.26
-  resolution: "@goldstack/template-user-management@npm:0.2.26"
+"@goldstack/template-user-management@npm:0.2.27":
+  version: 0.2.27
+  resolution: "@goldstack/template-user-management@npm:0.2.27"
   dependencies:
     "@aws-sdk/client-cognito-identity-provider": "npm:^3.1175.0"
     "@goldstack/infra": "npm:0.4.54"
@@ -1377,10 +1377,10 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     aws-jwt-verify: "npm:^3.2.0"
     source-map-support: "npm:^0.5.21"
-  checksum: 10/99a77f3abe53b32b91414fb579e4ceea7fd323c5a1a70e80f5103a6ee643f13afb320bc38eedf7e36b39fe8dc972afa2706482cf62336bc2a2f00e6198146d00
+  checksum: 10/a6285270fb8ce27af316231b3b2d46f92ee4eef7f8a72b0ef3e4f27e8fb02b5a9dae9b7557e81f2c847d283446eba27761400d2d0e19ac5521e09c21031fc872
   languageName: node
   linkType: hard
 
@@ -1524,9 +1524,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1537,14 +1537,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1556,7 +1556,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -7521,8 +7521,8 @@ __metadata:
   resolution: "user-management-1@workspace:packages/user-management-1"
   dependencies:
     "@aws-sdk/client-cognito-identity-provider": "npm:^3.1175.0"
-    "@goldstack/template-user-management": "npm:0.2.26"
-    "@goldstack/template-user-management-cli": "npm:0.1.132"
+    "@goldstack/template-user-management": "npm:0.2.27"
+    "@goldstack/template-user-management-cli": "npm:0.1.133"
     "@goldstack/utils-log": "npm:0.3.44"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
