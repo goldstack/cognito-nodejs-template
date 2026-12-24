@@ -1883,7 +1883,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["axios", "npm:1.20.0"],\
+          ["axios", "npm:1.23.0"],\
           ["handlebars", "npm:4.7.10"]\
         ],\
         "linkType": "HARD"\
@@ -3890,14 +3890,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["axios", [\
-      ["npm:1.20.0", {\
-        "packageLocation": "./.yarn/cache/axios-npm-1.20.0-0de8ee0ccf-0376b6178b.zip/node_modules/axios/",\
+      ["npm:1.23.0", {\
+        "packageLocation": "./.yarn/cache/axios-npm-1.23.0-a5cf7acbc6-dc49d13781.zip/node_modules/axios/",\
         "packageDependencies": [\
-          ["axios", "npm:1.20.0"],\
-          ["follow-redirects", "virtual:0de8ee0ccf1cc6d6d0ba568f07319c0f67fa0587ed0ac4847469c623cd8d5cd1beffd54aecdb94df90e216359637d89e7519a1d553a93edace44300538549c89#npm:1.16.2"],\
+          ["axios", "npm:1.23.0"],\
+          ["follow-redirects", "virtual:a5cf7acbc624d948dcafb39657a5cbbf8f28bef77524c536264875595f7dbb2a23f4431ec4a770a9ae05830f6e9800a4da5693604b2dc57037c16a3a8c8f9801#npm:1.16.3"],\
           ["form-data", "npm:4.0.6"],\
-          ["https-proxy-agent", "npm:5.0.1"],\
-          ["proxy-from-env", "npm:2.1.0"]\
+          ["https-proxy-agent", "npm:5.0.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5276,19 +5275,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["follow-redirects", [\
-      ["npm:1.16.2", {\
-        "packageLocation": "./.yarn/cache/follow-redirects-npm-1.16.2-fb70e4b665-3303addfa9.zip/node_modules/follow-redirects/",\
+      ["npm:1.16.3", {\
+        "packageLocation": "./.yarn/cache/follow-redirects-npm-1.16.3-4551c9ce14-ac3b15f7d1.zip/node_modules/follow-redirects/",\
         "packageDependencies": [\
-          ["follow-redirects", "npm:1.16.2"]\
+          ["follow-redirects", "npm:1.16.3"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:0de8ee0ccf1cc6d6d0ba568f07319c0f67fa0587ed0ac4847469c623cd8d5cd1beffd54aecdb94df90e216359637d89e7519a1d553a93edace44300538549c89#npm:1.16.2", {\
-        "packageLocation": "./.yarn/__virtual__/follow-redirects-virtual-58f10f4945/0/cache/follow-redirects-npm-1.16.2-fb70e4b665-3303addfa9.zip/node_modules/follow-redirects/",\
+      ["virtual:a5cf7acbc624d948dcafb39657a5cbbf8f28bef77524c536264875595f7dbb2a23f4431ec4a770a9ae05830f6e9800a4da5693604b2dc57037c16a3a8c8f9801#npm:1.16.3", {\
+        "packageLocation": "./.yarn/__virtual__/follow-redirects-virtual-2c893837e9/0/cache/follow-redirects-npm-1.16.3-4551c9ce14-ac3b15f7d1.zip/node_modules/follow-redirects/",\
         "packageDependencies": [\
           ["@types/debug", null],\
           ["debug", null],\
-          ["follow-redirects", "virtual:0de8ee0ccf1cc6d6d0ba568f07319c0f67fa0587ed0ac4847469c623cd8d5cd1beffd54aecdb94df90e216359637d89e7519a1d553a93edace44300538549c89#npm:1.16.2"]\
+          ["follow-redirects", "virtual:a5cf7acbc624d948dcafb39657a5cbbf8f28bef77524c536264875595f7dbb2a23f4431ec4a770a9ae05830f6e9800a4da5693604b2dc57037c16a3a8c8f9801#npm:1.16.3"]\
         ],\
         "packagePeers": [\
           "@types/debug",\
@@ -7740,7 +7739,7 @@ const RAW_RUNTIME_STATE =
           ["icss-utils", "virtual:cfcf48b24d0e9f00397cff7d583e2e5712b1ed790e0f851ab98eb7a046208e78d9eecfc4281a326abcfe3cc7106d648c3a987c234951c7e416f8f4ca1e2c9223#npm:5.1.0"],\
           ["postcss", "npm:8.5.31"],\
           ["postcss-modules-local-by-default", "virtual:02a7382c57345695f8ba36a3c91f470da55bc97f303ef1a0e84d701b488c88d117a8a13f65e0e5fb93994a92fc27364c632830516c62ab43e2f404479a61d8a6#npm:4.0.0"],\
-          ["postcss-selector-parser", "npm:6.1.5"],\
+          ["postcss-selector-parser", "npm:6.1.6"],\
           ["postcss-value-parser", "npm:4.2.0"]\
         ],\
         "packagePeers": [\
@@ -7773,7 +7772,7 @@ const RAW_RUNTIME_STATE =
           ["@types/postcss", null],\
           ["postcss", "npm:8.5.31"],\
           ["postcss-modules-scope", "virtual:02a7382c57345695f8ba36a3c91f470da55bc97f303ef1a0e84d701b488c88d117a8a13f65e0e5fb93994a92fc27364c632830516c62ab43e2f404479a61d8a6#npm:3.0.0"],\
-          ["postcss-selector-parser", "npm:6.1.5"]\
+          ["postcss-selector-parser", "npm:6.1.6"]\
         ],\
         "packagePeers": [\
           "@types/postcss",\
@@ -7821,11 +7820,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["postcss-selector-parser", [\
-      ["npm:6.1.5", {\
-        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-6.1.5-7a81aa8b56-bd6c1eddaf.zip/node_modules/postcss-selector-parser/",\
+      ["npm:6.1.6", {\
+        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-6.1.6-319565d880-5ed6171221.zip/node_modules/postcss-selector-parser/",\
         "packageDependencies": [\
-          ["cssesc", "npm:3.0.0"],\
-          ["postcss-selector-parser", "npm:6.1.5"],\
+          ["postcss-selector-parser", "npm:6.1.6"],\
           ["util-deprecate", "npm:1.0.2"]\
         ],\
         "linkType": "HARD"\
@@ -7930,15 +7928,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/promisify-child-process-npm-4.1.2-79d2b00c19-76662b53ab.zip/node_modules/promisify-child-process/",\
         "packageDependencies": [\
           ["promisify-child-process", "npm:4.1.2"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["proxy-from-env", [\
-      ["npm:2.1.0", {\
-        "packageLocation": "./.yarn/cache/proxy-from-env-npm-2.1.0-ce678f045b-fbbaf4dab2.zip/node_modules/proxy-from-env/",\
-        "packageDependencies": [\
-          ["proxy-from-env", "npm:2.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
